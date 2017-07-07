@@ -29,7 +29,7 @@ This issue will be open until we close User Story 2.
 ## How to use project
 - `git clone https://github.com/jmsalcido/shopify-auth-demo.git`
 - `npm run configure`
-- `edit .env`
+- `$EDITOR .env`
 - Add credentials above here
 - `source .env`
 - `npm install`
