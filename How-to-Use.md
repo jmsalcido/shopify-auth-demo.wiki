@@ -27,7 +27,7 @@ This issue will be open until we close User Story 2.
 
 
 ## How to use project
-- `git clone https://github.com/joyrexus/shopify-auth-demo.git`
+- `git clone https://github.com/jmsalcido/shopify-auth-demo.git`
 - `npm run configure`
 - `edit .env`
 - Add credentials above here
